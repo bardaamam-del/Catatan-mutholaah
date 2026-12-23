@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catatan Muthalaah & Isu Terkini</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #1e293b;
+            --text-muted: #64748b;
+            --primary-color: #2563eb;
+            --border-color: #e2e8f0;
+        }
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.25rem;
+            color: var(--primary-color);
+            text-decoration: none;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+            margin: 0;
+            padding: 0;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: var(--primary-color);
+        }
+        main {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+        }
+        section {
+            background: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 1.5rem;
+        }
+        h2 {
+            margin-top: 0;
+            font-size: 1.25rem;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 0.5rem;
+        }
+        .article-card, .link-item {
+            margin-bottom: 1rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        .article-card:last-child, .link-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .meta {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-color);
+            background: var(--card-bg);
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">Muthalaah & Isu</a>
+            <nav>
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#muthalaah">Muthalaah</a></li>
+                    <li><a href="#isu">Isu Terkini</a></li>
+                    <li><a href="#linkid">Link ID</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="content-column">
+            <section id="muthalaah">
+                <h2>Catatan Muthalaah</h2>
+                <article class="article-card">
+                    <h3>Judul Kajian / Kitab 1</h3>
+                    <div class="meta">Tanggal: 24 Desember 2026</div>
+                    <p>Ringkasan atau catatan penting dari hasil pembacaan dan penelaahan teks atau literatur terkini.</p>
+                </article>
+            </section>
+
+            <section id="isu">
+                <h2>Isu Terkini</h2>
+                <article class="article-card">
+                    <h3>Topik Isu Strategis 1</h3>
+                    <div class="meta">Kategori: Sosial & Teknologi</div>
+                    <p>Analisis singkat atau catatan kritis mengenai perkembangan isu aktual yang sedang berlangsung di masyarakat.</p>
+                </article>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <section id="linkid">
+                <h2>Tautan Link ID</h2>
+                <div class="link-item">
+                    <a href="#" target="_blank">Profil & Portofolio Utama</a>
+                    <div class="meta">Tautan identitas digital resmi</div>
+                </div>
+                <div class="link-item">
+                    <a href="#" target="_blank">Arsip Tulisan Lengkap</a>
+                    <div class="meta">Kumpulan artikel dan esai</div>
+                </div>
+                <div class="link-item">
+                    <a href="#" target="_blank">Hubungi / Saluran Komunikasi</a>
+                    <div class="meta">Media sosial & narahubung</div>
+                </div>
+            </section>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Catatan Muthalaah & Isu Terkini. Hak cipta dilindungi.</p>
+    </footer>
+
+</body>
+</html>
+@media screen and (max-width: 768px) { .nav-container { flex-direction: column; padding: 10px; } .nav-container nav ul { flex-direction: column; width: 100%; padding: 0; } .nav-container nav ul li { width: 100%; text-align: center; margin-bottom: 8px; } }
